@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------------------
+# Public preview repo — files kept out of version control
+# ---------------------------------------------------------------------------
+
+# Proprietary IFPEN LSODE solver — NOT distributed.
+# An ongoing work aims to provide a similar compiled LSODE solver (Fortran) (see README).
+LSODE_fortran/
+solver/
+*.dll
+*.so
+
+# Solver-compilation notebook — will be provided separately (kept local).
+Create_Solver_compile.ipynb
+
+# Claude Code working notes (not part of the public documentation).
+CLAUDE.md
+
+# ---------------------------------------------------------------------------
+# Data & results (not distributed with the code — provided later).
+# The folder skeletons are kept via .gitkeep; their contents are ignored.
+# ---------------------------------------------------------------------------
+Real_datasets/*
+Simulated_datasets/*
+Results_real_data/*
+Results_simulated_data/*
+CSV_files_results/*
+Final_results_csv_files/*
+# Saved figures may show confidential posteriors — kept out of the public repo for now.
+Plots_save/*
+!**/.gitkeep
+
+# Trained models / checkpoints
+*.pth
+*.pt
+*.pkl
+*.dill
+
+# ---------------------------------------------------------------------------
+# Python / Jupyter
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.virtual_documents/
+.venv/
+venv/
+env/
+
+# Optuna / logs
+*.db
+*.log
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
