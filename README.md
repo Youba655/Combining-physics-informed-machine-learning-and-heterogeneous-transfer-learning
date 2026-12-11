@@ -169,5 +169,5 @@ methodological illustration only.
 
 ## ✉️ Contact
 
-For any question about the method or about access to the solver/data once available, contact the author:
+For any question about the method or about access to the solver/data once available, contact:
 **Youba Abed** — abedyouba17@gmail.com
