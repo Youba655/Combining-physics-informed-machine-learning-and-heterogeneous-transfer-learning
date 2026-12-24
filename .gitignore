@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------------------
+# Public preview repo — files kept out of version control
+# ---------------------------------------------------------------------------
+
+# The LSODE solver and the literature parameter pickle belong to the companion
+# repository. This repository integrates the ODEs with torchdiffeq and reads the
+# data in memory, so these artifacts are never stored or committed here.
+hdn_solver_build/
+LSODE_fortran/
+solver/
+*.dll
+*.so
+
+# Solver-compilation notebook belongs to the companion repository; ignored here.
+Create_Solver_compile.ipynb
+
+# Claude Code working notes (not part of the public documentation).
+CLAUDE.md
+
+# ---------------------------------------------------------------------------
+# Result and output folders produced locally when the notebooks run. The folder
+# skeletons are kept via .gitkeep; their contents are ignored.
+# ---------------------------------------------------------------------------
+Results_simulated_data/*
+Final_results_csv_files/*
+!**/.gitkeep
+
+# Trained models / checkpoints
+*.pth
+*.pt
+*.pkl
+*.dill
+
+# ---------------------------------------------------------------------------
+# Python / Jupyter
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.virtual_documents/
+.venv/
+venv/
+env/
+
+# Optuna / logs
+*.db
+*.log
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
