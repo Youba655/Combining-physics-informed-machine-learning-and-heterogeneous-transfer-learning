@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Author: Youba Abed
 """In-memory access to the source calibration and simulated data (companion repo).
 
 The methods in this repository integrate the kinetic ODEs with torchdiffeq, so

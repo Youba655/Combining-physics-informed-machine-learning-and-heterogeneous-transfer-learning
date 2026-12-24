@@ -1,3 +1,4 @@
+# Author: Youba Abed
 ################################################################################
 # Kennard-Stone Efficient Sampling Implementation
 # Source: https://github.com/ajz34/Kennard-Stone-Efficient
